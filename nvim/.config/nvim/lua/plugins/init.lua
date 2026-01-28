@@ -30,6 +30,40 @@ return {
   },
 
   {
+    "nvim-tree/nvim-tree.lua",
+    opts = {
+
+      view = {
+        relativenumber = true,
+        float = {
+          enable = true,
+          open_win_config = function()
+            local screen_w = vim.opt.columns:get()
+            local screen_h = vim.opt.lines:get() - vim.opt.cmdheight:get()
+            local window_w = screen_w * 0.3
+            local window_h = screen_h * 0.8
+            local window_w_int = math.floor(window_w)
+            local window_h_int = math.floor(window_h)
+            local center_x = (screen_w - window_w) / 2
+            local center_y = ((vim.opt.lines:get() - window_h) / 2) - vim.opt.cmdheight:get()
+            return {
+              border = "rounded",
+              relative = "editor",
+              row = center_y,
+              col = center_x,
+              width = window_w_int,
+              height = window_h_int,
+            }
+          end,
+        },
+        width = function()
+          return math.floor(vim.opt.columns:get() * 0.8)
+        end,
+      },
+    },
+  },
+
+  {
     "nvim-treesitter/nvim-treesitter",
     opts = {
       indent = { enable = true },
@@ -57,48 +91,48 @@ return {
       --Config goes here
     },
   },
-  {
-    "folke/trouble.nvim",
-    dependencies = { "nvim-tree/nvim-web-devicons" },
-    opts = {
-      -- your configuration comes here
-      -- or leave it empty ;to use the default settings
-      -- refer to the configuration section below
-    },
-    keys = {
-      {
-        "<leader>lf",
-        "<cmd>Trouble diagnostics toggle<cr>",
-        desc = "Diagnostics (Trouble)",
-      },
-      {
-        "<leader>xX",
-        "<cmd>Trouble diagnostics toggle filter.buf=0<cr>",
-        desc = "Buffer Diagnostics (Trouble)",
-      },
-      {
-        "<leader>cs",
-        "<cmd>Trouble symbols toggle focus=false<cr>",
-        desc = "Symbols (Trouble)",
-      },
-      {
-        "<leader>cl",
-        "<cmd>Trouble lsp toggle focus=false win.position=right<cr>",
-        desc = "LSP Definitions / references / ... (Trouble)",
-      },
-      {
-        "<leader>xL",
-        "<cmd>Trouble loclist toggle<cr>",
-        desc = "Location List (Trouble)",
-      },
-      {
-        "<leader>xQ",
-        "<cmd>Trouble qflist toggle<cr>",
-        desc = "Quickfix List (Trouble)",
-      },
-    },
-    lazy = false,
-  },
+  -- {
+  --   "folke/trouble.nvim",
+  --   dependencies = { "nvim-tree/nvim-web-devicons" },
+  --   opts = {
+  --     -- your configuration comes here
+  --     -- or leave it empty ;to use the default settings
+  --     -- refer to the configuration section below
+  --   },
+  --   keys = {
+  --     {
+  --       "<leader>lf",
+  --       "<cmd>Trouble diagnostics toggle<cr>",
+  --       desc = "Diagnostics (Trouble)",
+  --     },
+  --     {
+  --       "<leader>xX",
+  --       "<cmd>Trouble diagnostics toggle filter.buf=0<cr>",
+  --       desc = "Buffer Diagnostics (Trouble)",
+  --     },
+  --     {
+  --       "<leader>cs",
+  --       "<cmd>Trouble symbols toggle focus=false<cr>",
+  --       desc = "Symbols (Trouble)",
+  --     },
+  --     {
+  --       "<leader>cl",
+  --       "<cmd>Trouble lsp toggle focus=false win.position=right<cr>",
+  --       desc = "LSP Definitions / references / ... (Trouble)",
+  --     },
+  --     {
+  --       "<leader>xL",
+  --       "<cmd>Trouble loclist toggle<cr>",
+  --       desc = "Location List (Trouble)",
+  --     },
+  --     {
+  --       "<leader>xQ",
+  --       "<cmd>Trouble qflist toggle<cr>",
+  --       desc = "Quickfix List (Trouble)",
+  --     },
+  --   },
+  --   lazy = false,
+  -- },
   {
     "hrsh7th/nvim-cmp",
     opts = function()
@@ -202,111 +236,15 @@ return {
     lazy = false,
   },
   {
-    "epwalsh/obsidian.nvim",
-    version = "*", -- recommended, use latest release instead of latest commit
-    lazy = true,
-    ft = "markdown",
-    -- Replace the above line with this if you only want to load obsidian.nvim for markdown files in your vault:
-    -- event = {
-    --   -- If you want to use the home shortcut '~' here you need to call 'vim.fn.expand'.
-    --   -- E.g. "BufReadPre " .. vim.fn.expand "~" .. "/my-vault/**.md"
-    --   "BufReadPre path/to/my-vault/**.md",
-    --   "BufNewFile path/to/my-vault/**.md",
-    -- },
-    dependencies = {
-      -- Required.
-      "nvim-lua/plenary.nvim",
-
-      -- see below for full list of optional dependencies 👇
-    },
-    opts = {
-      workspaces = {
-        {
-          name = "personal",
-          path = "~/Documents/Notes",
-        },
-        -- {
-        --   name = "work",
-        --   path = "~/vaults/work",
-        -- },
-      },
-
-      -- see below for full list of options 👇
-    },
-  },
-  {
     "nvim-lua/plenary.nvim",
-  },
-  {
-    "theprimeagen/harpoon",
-    branch = "harpoon2",
-    dependencies = { "nvim-lua/plenary.nvim" },
-    config = function()
-      require("harpoon"):setup()
-    end,
-    keys = {
-      {
-        "<leader>A",
-        function()
-          require("harpoon"):list():add()
-        end,
-        desc = "harpoon file",
-      },
-      {
-        "<leader>r",
-        function()
-          require("harpoon"):list():remove()
-        end,
-        desc = "harpoon file",
-      },
-      {
-        "<leader>a",
-        function()
-          local harpoon = require "harpoon"
-          harpoon.ui:toggle_quick_menu(harpoon:list())
-        end,
-        desc = "harpoon quick menu",
-      },
-      {
-        "<leader>1",
-        function()
-          require("harpoon"):list():select(1)
-        end,
-        desc = "harpoon to file 1",
-      },
-      {
-        "<leader>2",
-        function()
-          require("harpoon"):list():select(2)
-        end,
-        desc = "harpoon to file 2",
-      },
-      {
-        "<leader>3",
-        function()
-          require("harpoon"):list():select(3)
-        end,
-        desc = "harpoon to file 3",
-      },
-      {
-        "<leader>4",
-        function()
-          require("harpoon"):list():select(4)
-        end,
-        desc = "harpoon to file 4",
-      },
-      {
-        "<leader>5",
-        function()
-          require("harpoon"):list():select(5)
-        end,
-        desc = "harpoon to file 5",
-      },
-    },
   },
   {
     "edluffy/hologram.nvim",
     lazy = false,
+  },
+  {
+    "MunifTanjim/nui.nvim",
+    lazy = false, -- force load immediately
   },
   {
     "folke/noice.nvim",
@@ -342,12 +280,23 @@ return {
         -- hover = {
         --   enabled = false,
         -- },
+        routes = {
+          {
+            filter = { event = "msg_show" },
+            view = "notify",
+          },
+        },
+        messages = {
+          enabled = true,
+          view = "notify", -- show normal messages via notify
+          -- you can also filter or format if needed
+        },
         presets = {
           -- bottom_search = true,         -- use a classic bottom cmdline for search
           -- command_palette = true,       -- position the cmdline and popupmenu together
           long_message_to_split = true, -- long messages will be sent to a split
-          -- inc_rename = false, -- enables an input dialog for inc-rename.nvim
-          lsp_doc_border = false, -- add a border to hover docs and signature help
+          inc_rename = true, -- enables an input dialog for inc-rename.nvim
+          lsp_doc_border = true, -- add a border to hover docs and signature help
         },
       }
     end,
@@ -358,75 +307,82 @@ return {
       "DB",
     },
   },
-  {
-    "kristijanhusak/vim-dadbod-ui",
-    dependencies = {
-      { "tpope/vim-dadbod", lazy = true },
-      { "kristijanhusak/vim-dadbod-completion", ft = { "sql", "mysql", "plsql" }, lazy = true },
-    },
-    cmd = {
-      "DBUI",
-      "DBUIToggle",
-      "DBUIAddConnection",
-      "DBUIFindBuffer",
-    },
-    init = function()
-      -- Your DBUI configuration
-      vim.g.db_ui_use_nerd_fonts = 1
-    end,
-  },
-  {
-    "kristijanhusak/vim-dadbod-completion",
-    init = function()
-      -- Your DBUI configuration
-      vim.g.db_ui_use_nvim_notify = 1
-      vim.g.db_ui_use_nerd_fonts = 1
-    end,
-  },
-  {
-    "iamcco/markdown-preview.nvim",
-    cmd = { "MarkdownPreviewToggle", "MarkdownPreview", "MarkdownPreviewStop" },
-    mappings = { "<leader>pv" },
-    build = "cd app && yarn install",
-    init = function()
-      vim.g.mkdp_filetypes = { "markdown" }
-    end,
-    ft = { "markdown" },
-  },
   -- {
-  --   "preservim/vim-pencil",
-  --   cmd = "PencilToggle",
-  -- },
-  -- {
-  --   "gaoDean/autolist.nvim",
-  --   ft = {
-  --     "markdown",
+  --   "kristijanhusak/vim-dadbod-ui",
+  --   dependencies = {
+  --     { "tpope/vim-dadbod",                     lazy = true },
+  --     { "kristijanhusak/vim-dadbod-completion", ft = { "sql", "mysql", "plsql" }, lazy = true },
   --   },
-  --   config = function()
-  --     require("autolist").setup()
-  --
-  --     vim.keymap.set("i", "<tab>", "<cmd>AutolistTab<cr>")
-  --     vim.keymap.set("i", "<s-tab>", "<cmd>AutolistShiftTab<cr>")
-  --     vim.keymap.set("i", "<c-t>", "<c-t><cmd>AutolistRecalculate<cr>") -- an example of using <c-t> to indent
-  --     vim.keymap.set("i", "<CR>", "<CR><cmd>AutolistNewBullet<cr>")
-  --     vim.keymap.set("n", "o", "o<cmd>AutolistNewBullet<cr>")
-  --     vim.keymap.set("n", "O", "O<cmd>AutolistNewBulletBefore<cr>")
-  --     -- vim.keymap.set("n", "<CR>", "<cmd>AutolistToggleCheckbox<cr><CR>")
-  --     -- vim.keymap.set("n", "<C-r>", "<cmd>AutolistRecalculate<cr>")
-  --
-  --     -- cycle list types with dot-repeat
-  --     vim.keymap.set("n", "<leader>cn", require("autolist").cycle_next_dr, { expr = true })
-  --     vim.keymap.set("n", "<leader>cp", require("autolist").cycle_prev_dr, { expr = true })
-  --
-  --     -- if you don't want dot-repeat
-  --     -- vim.keymap.set("n", "<leader>cn", "<cmd>AutolistCycleNext<cr>")
-  --     -- vim.keymap.set("n", "<leader>cp", "<cmd>AutolistCycleNext<cr>")
-  --
-  --     -- functions to recalculate list on edit
-  --     vim.keymap.set("n", ">>", ">><cmd>AutolistRecalculate<cr>")
-  --     vim.keymap.set("n", "<<", "<<<cmd>AutolistRecalculate<cr>")
-  --     vim.keymap.set("n", "dd", "dd<cmd>AutolistRecalculate<cr>")
-  --     vim.keymap.set("v", "d", "d<cmd>AutolistRecalculate<cr>")
+  --   cmd = {
+  --     "DBUI",
+  --     "DBUIToggle",
+  --     "DBUIAddConnection",
+  --     "DBUIFindBuffer",
+  --   },
+  --   init = function()
+  --     -- Your DBUI configuration
+  --     vim.g.db_ui_use_nerd_fonts = 1
   --   end,
   -- },
+  -- {
+  --   "kristijanhusak/vim-dadbod-completion",
+  --   init = function()
+  --     -- Your DBUI configuration
+  --     vim.g.db_ui_use_nvim_notify = 1
+  --     vim.g.db_ui_use_nerd_fonts = 1
+  --   end,
+  -- },
+  {
+    "NeogitOrg/neogit",
+    cmd = { "Neogit" },
+    dependencies = {
+      "nvim-lua/plenary.nvim", -- required
+      "sindrets/diffview.nvim", -- optional - Diff integration
+
+      -- Only one of these is needed.
+      "nvim-telescope/telescope.nvim", -- optional
+      "ibhagwan/fzf-lua", -- optional
+      "echasnovski/mini.pick", -- optional
+    },
+    config = true,
+  },
+  {
+    "smjonas/inc-rename.nvim",
+    lazy = false,
+    opts = {
+      cmd_name = "Rename",
+    },
+  },
+  {
+    "debugloop/telescope-undo.nvim",
+    dependencies = { -- note how they're inverted to above example
+      {
+        "nvim-telescope/telescope.nvim",
+        dependencies = { "nvim-lua/plenary.nvim" },
+      },
+    },
+    keys = {
+      { -- lazy style key map
+        "<leader>u",
+        "<cmd>Telescope undo<cr>",
+        desc = "undo history",
+      },
+    },
+    opts = {
+      -- don't use `defaults = { }` here, do this in the main telescope spec
+      extensions = {
+        undo = {
+          -- telescope-undo.nvim config, see below
+        },
+        -- no other extensions here, they can have their own spec too
+      },
+    },
+    config = function(_, opts)
+      -- Calling telescope's setup from multiple specs does not hurt, it will happily merge the
+      -- configs for us. We won't use data, as everything is in it's own namespace (telescope
+      -- defaults, as well as each extension).
+      require("telescope").setup(opts)
+      require("telescope").load_extension "undo"
+    end,
+  },
 }

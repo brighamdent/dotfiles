@@ -25516,3 +25516,996 @@ Nov 12 10:58 : output: Failed to pause "Pulse Audio" (pulse): failed to connect 
 Nov 12 17:36 : player: played "State Champs - Dead and Gone.ogg"
 Nov 14 09:13 : player: played "Kayla Diamond - Carnival Hearts.ogg"
 Nov 15 23:13 : player: played "Kayla Diamond - Carnival Hearts.ogg"
+Nov 20 08:17 : player: played "Kayla Diamond - Carnival Hearts.ogg"
+Nov 28 18:14 : player: played "Kayla Diamond - Carnival Hearts.ogg"
+Nov 28 21:17 : player: played "Kayla Diamond - Carnival Hearts.ogg"
+Nov 29 23:17 : player: played "Kayla Diamond - Carnival Hearts.ogg"
+Nov 30 08:06 : player: played "Kayla Diamond - Carnival Hearts.ogg"
+Nov 30 11:03 : player: played "Kayla Diamond - Carnival Hearts.ogg"
+Dec 01 15:52 : player: played "OneRepublic - Feel Again.ogg"
+Dec 01 15:58 : player: played "OneRepublic - Feel Again.ogg"
+Dec 01 16:02 : player: played "OneRepublic - Feel Again.ogg"
+Dec 11 16:45 : player: played "OneRepublic - Feel Again.ogg"
+Dec 12 13:20 : player: played "OneRepublic - Feel Again.ogg"
+Dec 12 17:13 : player: played "OneRepublic - Feel Again.ogg"
+Dec 17 19:26 : player: played "OneRepublic - Feel Again.ogg"
+Dec 29 10:22 : player: played "OneRepublic - Feel Again.ogg"
+Jan 05 18:53 : player: played "OneRepublic - Feel Again.ogg"
+Jan 09 17:26 : player: played "OneRepublic - Feel Again.ogg"
+Jan 10 19:34 : player: played "OneRepublic - Feel Again.ogg"
+Jan 11 12:03 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:03 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:03 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:07 : player: played "Michael Bublé - Haven't Met You Yet.ogg"
+Jan 11 12:07 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:10 : player: played "Twenty One Pilots - Pet Cheetah.ogg"
+Jan 11 12:10 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:13 : player: played "The White Stripes - We're Going To Be Friends.ogg"
+Jan 11 12:13 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:16 : player: played "Don Omar - No Sigue Modas Aka Ella No Sigue Modas.ogg"
+Jan 11 12:16 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:20 : player: played "Masketta Fall - Parachute.ogg"
+Jan 11 12:20 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:24 : player: played "AJR - Turning Out.ogg"
+Jan 11 12:24 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:27 : player: played "Juan Gabriel - No Tengo Dinero.ogg"
+Jan 11 12:27 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:30 : player: played "Cage The Elephant - Ain't No Rest for the Wicked.ogg"
+Jan 11 12:30 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:34 : player: played "KAROL G - LOCATION.ogg"
+Jan 11 12:34 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:37 : player: played "Scott Helman - Sweet Tooth.ogg"
+Jan 11 12:37 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:38 : player: played "Loren Allred - Never Enough (Reprise).ogg"
+Jan 11 12:38 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:42 : player: played "Rich Music LTD - Quizas.ogg"
+Jan 11 12:42 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:45 : player: played "Nightcore - Monster (Dotexe Remix).ogg"
+Jan 11 12:45 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:48 : player: played "NateWantsToBattle - Branded.ogg"
+Jan 11 12:48 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:52 : player: played "Post Malone - Candy Paint.ogg"
+Jan 11 12:52 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:55 : player: played "Alan Walker - The Spectre.ogg"
+Jan 11 12:55 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 12:58 : player: played "Daddy Yankee - X ÚLTIMA VEZ.ogg"
+Jan 11 12:58 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:01 : player: played "Sergi - Seguro Te Pierdo.ogg"
+Jan 11 13:01 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:04 : player: played "Benson Boone - Beautiful Things.ogg"
+Jan 11 13:04 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:07 : player: played "Queen - Good Old Fashioned Lover Boy.ogg"
+Jan 11 13:07 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:12 : player: played "Travis Scott - SICKO MODE.ogg"
+Jan 11 13:12 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:15 : player: played "Imagine Dragons - Whatever It Takes.ogg"
+Jan 11 13:15 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:18 : player: played "OneRepublic - Human.ogg"
+Jan 11 13:18 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:21 : player: played "AJR - World's Smallest Violin.ogg"
+Jan 11 13:21 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:25 : player: played "Imagine Dragons - Mouth Of The River.ogg"
+Jan 11 13:25 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:28 : player: played "Russ - Me You.ogg"
+Jan 11 13:28 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:31 : player: played "LAGOS - Mónaco.ogg"
+Jan 11 13:31 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:34 : player: played "Wrabel - The Village.ogg"
+Jan 11 13:34 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:38 : player: played "Bastille - Icarus.ogg"
+Jan 11 13:38 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:41 : player: played "Bastille - Joy.ogg"
+Jan 11 13:41 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:45 : player: played "Imagine Dragons - Gold.ogg"
+Jan 11 13:45 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:50 : player: played "Twenty One Pilots - Chlorine.ogg"
+Jan 11 13:50 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:52 : player: played "Lauri Garcia - Miel.ogg"
+Jan 11 13:52 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:56 : player: played "Falling In Reverse - Champion.ogg"
+Jan 11 13:56 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 13:59 : player: played "Lou Cornago - Te Echo de Menos.ogg"
+Jan 11 13:59 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:02 : player: played "Karina y Marina - Gemelas y Estrellas.ogg"
+Jan 11 14:02 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:06 : player: played "J. Cole - MIDDLE CHILD.ogg"
+Jan 11 14:06 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:09 : player: played "AJR - 100 Bad Days.ogg"
+Jan 11 14:09 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:12 : player: played "Alan Walker - I Don't Wanna Go.ogg"
+Jan 11 14:12 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:15 : player: played "The Wanted - Glad You Came.ogg"
+Jan 11 14:15 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:18 : player: played "Drake Bell - Fuego Lento.ogg"
+Jan 11 14:18 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:22 : player: played "NF - Lie.ogg"
+Jan 11 14:22 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:25 : player: played "Florida Georgia Line - Simple.ogg"
+Jan 11 14:25 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:28 : player: played "Martin Garrix - There for You.ogg"
+Jan 11 14:28 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:31 : player: played "Michael Bublé - I Believe in You.ogg"
+Jan 11 14:31 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:35 : player: played "Sie7e - Tengo Tu Love.ogg"
+Jan 11 14:35 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:38 : player: played "Dean Lewis - Be Alright.ogg"
+Jan 11 14:38 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:42 : player: played "Bastille - Laughter Lines - Bonus Track.ogg"
+Jan 11 14:42 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:45 : player: played "benny blanco - Eastside (with Halsey & Khalid).ogg"
+Jan 11 14:45 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:48 : player: played "The Vamps - Somebody To You.ogg"
+Jan 11 14:48 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:51 : player: played "Salma - efectos secundarios.ogg"
+Jan 11 14:51 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:54 : player: played "Bad Bunny - Me Porto Bonito.ogg"
+Jan 11 14:54 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:56 : player: played "Nio Garcia - AM.ogg"
+Jan 11 14:56 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 14:59 : player: played "Carlos Sadness - Chocolate y Nata.ogg"
+Jan 11 14:59 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:03 : player: played "Sia - Cheap Thrills.ogg"
+Jan 11 15:03 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:06 : player: played "Jack & Jack - Beg.ogg"
+Jan 11 15:06 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:09 : player: played "Imagine Dragons - Warriors.ogg"
+Jan 11 15:09 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:12 : player: played "Forest Blakk - Love Me.ogg"
+Jan 11 15:12 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:15 : player: played "Marshmello - Happier.ogg"
+Jan 11 15:15 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:20 : player: played "AJR - Finale (Can't Wait To See What You Do Next).ogg"
+Jan 11 15:20 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:22 : player: played "Queen - You're My Best Friend.ogg"
+Jan 11 15:22 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:25 : player: played "Charlie Puth - The Way I Am.ogg"
+Jan 11 15:25 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:29 : player: played "Half the Animal - Babylon.ogg"
+Jan 11 15:29 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:32 : player: played "MARLENA - Me Sabe Mal.ogg"
+Jan 11 15:32 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:35 : player: played "Kygo - Stranger Things (feat. OneRepublic) - Alan Walker Remix.ogg"
+Jan 11 15:35 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:38 : player: played "Queen - Bicycle Race.ogg"
+Jan 11 15:38 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:42 : player: played "Fall Out Boy - Uma Thurman.ogg"
+Jan 11 15:42 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:45 : player: played "Alan Walker - Lost Control.ogg"
+Jan 11 15:45 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:49 : exception: Failed to decode /home/brigham/media/music/Liked Songs/La Fúmiga - Cap. 2: Havia de passar (feat. The Tyets).ogg; Failed to open '/home/brigham/media/music/Liked Songs/La Fúmiga - Cap. 2: Havia de passar (feat. The Tyets).ogg': No such file or directory
+Jan 11 15:49 : player: played "Imagine Dragons - Rise Up.ogg"
+Jan 11 15:49 : player: played "La Fúmiga - Cap. 2: Havia de passar (feat. The Tyets).ogg"
+Jan 11 15:49 : exception: Failed to decode /home/brigham/media/music/Liked Songs/La Fúmiga - Cap. 2: Havia de passar (feat. The Tyets).ogg; Failed to open '/home/brigham/media/music/Liked Songs/La Fúmiga - Cap. 2: Havia de passar (feat. The Tyets).ogg': No such file or directory
+Jan 11 15:49 : player: played "La Fúmiga - Cap. 2: Havia de passar (feat. The Tyets).ogg"
+Jan 11 15:49 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:52 : player: played "Alex Palomo - Zumito.ogg"
+Jan 11 15:52 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:55 : player: played "The Heydaze - New Religion.ogg"
+Jan 11 15:55 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 15:59 : player: played "R. City - Locked Away (feat. Adam Levine).ogg"
+Jan 11 15:59 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:03 : player: played "OneRepublic - Kids.ogg"
+Jan 11 16:03 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:07 : player: played "Why Don't We - I Don't Belong In This Club.ogg"
+Jan 11 16:07 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:09 : player: played "OneRepublic - Connection.ogg"
+Jan 11 16:09 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:13 : player: played "AJR - Bud Like You.ogg"
+Jan 11 16:13 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:16 : player: played "DJ Snake - Let Me Love You.ogg"
+Jan 11 16:16 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:19 : player: played "Bastille - Pompeii.ogg"
+Jan 11 16:19 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:23 : player: played "GROUPLOVE - Ways to Go.ogg"
+Jan 11 16:23 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:26 : player: played "Elektronomia - Sparks.ogg"
+Jan 11 16:26 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:30 : player: played "Imagine Dragons - Believer.ogg"
+Jan 11 16:30 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:33 : player: played "Drake - God's Plan.ogg"
+Jan 11 16:33 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:37 : player: played "Marianas Trench - B Team.ogg"
+Jan 11 16:37 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:39 : player: played "Luis Fonsi - Bésame.ogg"
+Jan 11 16:39 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:43 : player: played "I DONT KNOW HOW BUT THEY FOUND ME - Choke.ogg"
+Jan 11 16:43 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:47 : player: played "MKTO - Just Imagine It.ogg"
+Jan 11 16:47 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:50 : player: played "Jon Bellion - Maybe IDK.ogg"
+Jan 11 16:50 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:52 : player: played "Ansel Elgort - All I Think About Is You.ogg"
+Jan 11 16:52 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:54 : player: played "Ansel Elgort - All I Think About Is You.ogg"
+Jan 11 16:54 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:54 : player: played "Ansel Elgort - All I Think About Is You.ogg"
+Jan 11 16:54 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 16:56 : player: played "Ed Maverick - Fuentes de Ortiz.ogg"
+Jan 11 16:58 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:00 : player: played "Ed Maverick - Fuentes de Ortiz.ogg"
+Jan 11 17:00 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:03 : player: played "George Ezra - Shotgun.ogg"
+Jan 11 17:03 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:04 : player: played "George Ezra - Shotgun.ogg"
+Jan 11 17:04 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:07 : player: played "Clean Bandit - Rather Be (feat. Jess Glynne).ogg"
+Jan 11 17:07 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:10 : player: played "Aitana - + (MÁS).ogg"
+Jan 11 17:11 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:11 : player: played "Aitana - + (MÁS).ogg"
+Jan 11 17:11 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:13 : player: played "Imagine Dragons - Bad Liar.ogg"
+Jan 11 17:13 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:16 : player: played "Imagine Dragons - Bad Liar.ogg"
+Jan 11 17:16 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:20 : player: played "Imagine Dragons - Every Night.ogg"
+Jan 11 17:20 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:21 : player: played "DJ Khalil - Elevate (feat. Denzel Curry, YBN Cordae, SwaVay, Trevor Rich).ogg"
+Jan 11 17:21 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:24 : player: played "DJ Khalil - Elevate (feat. Denzel Curry, YBN Cordae, SwaVay, Trevor Rich).ogg"
+Jan 11 17:24 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:27 : player: played "Samanta Duque - Amores.ogg"
+Jan 11 17:27 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:27 : player: played "Why Don't We - Hooked.ogg"
+Jan 11 17:28 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:28 : player: played "Why Don't We - Hooked.ogg"
+Jan 11 17:28 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:32 : player: played "Why Don't We - Hooked.ogg"
+Jan 11 17:32 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:32 : player: played "Rauw Alejandro - Todo De Ti.ogg"
+Jan 11 17:33 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:36 : player: played "Rauw Alejandro - Todo De Ti.ogg"
+Jan 11 17:36 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:37 : player: played "WALK THE MOON - Shut Up and Dance.ogg"
+Jan 11 17:38 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:39 : player: played "WALK THE MOON - Shut Up and Dance.ogg"
+Jan 11 17:39 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:44 : player: played "Twenty One Pilots - The Judge.ogg"
+Jan 11 17:44 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:45 : player: played "Imagine Dragons - Thunder _ Young Dumb & Broke (with Khalid) - Medley.ogg"
+Jan 11 17:46 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:48 : player: played "Imagine Dragons - Thunder _ Young Dumb & Broke (with Khalid) - Medley.ogg"
+Jan 11 17:48 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:49 : player: played "Imagine Dragons - Thunder _ Young Dumb & Broke (with Khalid) - Medley.ogg"
+Jan 11 17:49 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:51 : player: played "Talking Heads - Burning Down the House.ogg"
+Jan 11 17:51 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:52 : player: played "Talking Heads - Burning Down the House.ogg"
+Jan 11 17:53 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:54 : player: played "Talking Heads - Burning Down the House.ogg"
+Jan 11 17:54 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:56 : player: played "CNCO - Volverte a Ver.ogg"
+Jan 11 17:57 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:59 : player: played "CNCO - Volverte a Ver.ogg"
+Jan 11 17:59 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 17:59 : player: played "GROUPLOVE - Colours.ogg"
+Jan 11 17:59 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 18:03 : player: played "GROUPLOVE - Colours.ogg"
+Jan 11 18:03 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 18:04 : player: played "Rochy RD - Ella No Es Tuya - Remix.ogg"
+Jan 11 18:05 : output: Failed to play on "Pulse Audio" (pulse): failed to connect the stream: No such entity
+Jan 11 18:07 : exception: Failed to decode /home/brigham/media/music/Liked Songs/Joe "Bean" Esposito - You're The Best.ogg; Failed to open '/home/brigham/media/music/Liked Songs/Joe "Bean" Esposito - You're The Best.ogg': No such file or directory
+Jan 11 18:07 : player: played "Rochy RD - Ella No Es Tuya - Remix.ogg"
+Jan 11 18:07 : player: played "Joe "Bean" Esposito - You're The Best.ogg"
+2025-03-31T18:59:57 update: added /Ruth B. - Lost Boy.ogg
+2025-03-31T18:59:57 update: added /AJR - Turning Out Pt. ii.ogg
+2025-03-31T18:59:57 update: added /Imagine Dragons - I’m So Sorry.ogg
+2025-03-31T18:59:57 update: added /Alvaro Soler - Mañana.ogg
+2025-03-31T18:59:57 update: added /lovelytheband - broken.ogg
+2025-03-31T18:59:57 update: added /Salma - efectos secundarios.ogg
+2025-03-31T18:59:57 update: added /._1.ogg
+2025-03-31T18:59:57 update: added /Imagine Dragons - Trouble.ogg
+2025-03-31T18:59:57 update: added /Modest Mouse - Lampshades on Fire.ogg
+2025-03-31T18:59:57 update: added /Queen - We Will Rock You.ogg
+2025-03-31T18:59:57 update: added /Juice WRLD - Lucid Dreams.ogg
+2025-03-31T18:59:57 update: added /Daddy Yankee - Lo Que Pasó, Pasó.ogg
+2025-03-31T18:59:57 update: added /Carlos Vives - Canción Bonita.ogg
+2025-03-31T18:59:57 update: added /CARSTN - Chasing Tomorrow.ogg
+2025-03-31T18:59:57 update: added /RUGGERO - Si Tú No Estás.ogg
+2025-03-31T18:59:57 update: added /Zedd - Stay.ogg
+2025-03-31T18:59:57 update: added /Wrabel - The Village.ogg
+2025-03-31T18:59:57 update: added /Miike Snow - Lonely Life.ogg
+2025-03-31T18:59:57 update: added /Imagine Dragons - The Unknown.ogg
+2025-03-31T18:59:57 update: added /Marianas Trench - B Team.ogg
+2025-03-31T18:59:57 update: added /Young the Giant - Cough Syrup.ogg
+2025-03-31T18:59:57 update: added /Selena Gomez - Back To You.ogg
+2025-03-31T18:59:57 update: added /Queen - Play The Game.ogg
+2025-03-31T18:59:57 update: added /Twenty One Pilots - House of Gold.ogg
+2025-03-31T18:59:57 update: added /J Balvin - Forever My Love.ogg
+2025-03-31T18:59:57 update: added /GROUPLOVE - Tongue Tied.ogg
+2025-03-31T18:59:57 update: added /Joel DELEÓN - La Culpa.ogg
+2025-03-31T18:59:57 update: added /Khalid - Young Dumb & Broke.ogg
+2025-03-31T18:59:57 update: added /AJR - Turning Out.ogg
+2025-03-31T18:59:57 update: added /Banda Tierra Sagrada - La Buena y la Mala.ogg
+2025-03-31T18:59:57 update: added /Breakbot - Baby I'm Yours - feat. Irfrane.ogg
+2025-03-31T18:59:57 update: added /Shinedown - Enemies.ogg
+2025-03-31T18:59:57 update: added /Panic! At The Disco - Roaring 20s.ogg
+2025-03-31T18:59:57 update: added /X Ambassadors - Unsteady.ogg
+2025-03-31T18:59:57 update: added /Imagine Dragons - Mouth Of The River.ogg
+2025-03-31T18:59:57 update: added /Blackpanda - miss u.ogg
+2025-03-31T18:59:57 update: added /Michelle Williams - Tightrope.ogg
+2025-03-31T18:59:57 update: added /Alan Walker - Faded.ogg
+2025-03-31T18:59:57 update: added /Jonathan Groff - You'll Be Back.ogg
+2025-03-31T18:59:57 update: added /Bruno Mars - That's What I Like - Alan Walker Remix.ogg
+2025-03-31T18:59:57 update: added /ADSO - Que Casualidad.ogg
+2025-03-31T18:59:57 update: added /AJR - The Entertainment's Here.ogg
+2025-03-31T18:59:57 update: added /Jay Sean - Down.ogg
+2025-03-31T18:59:57 update: added /Benny Benassi - Cinema (feat. Gary Go) - Radio Edit.ogg
+2025-03-31T18:59:57 update: added /Drake - God's Plan.ogg
+2025-03-31T18:59:57 update: added /Imagine Dragons - Bleeding Out.ogg
+2025-03-31T18:59:57 update: added /Bad Bunny - MIA (feat. Drake).ogg
+2025-03-31T18:59:57 update: added /Avicii - SOS.ogg
+2025-03-31T18:59:57 update: added /Pascal - Sonrisas.ogg
+2025-03-31T18:59:57 update: added /Eminem - Cleanin' Out My Closet.ogg
+2025-03-31T18:59:58 update: added /Bleachers - I Wanna Get Better.ogg
+2025-03-31T18:59:58 update: added /Alex Palomo - Zumito.ogg
+2025-03-31T18:59:58 update: added /Mau y Ricky - Dolería.ogg
+2025-03-31T18:59:58 update: added /Ansel Elgort - All I Think About Is You.ogg
+2025-03-31T18:59:58 update: added /Imagine Dragons - Dancing In The Dark.ogg
+2025-03-31T18:59:58 update: added /Hugh Jackman - From Now On.ogg
+2025-03-31T18:59:58 update: added /iñigo quintero - Si No Estás.ogg
+2025-03-31T18:59:58 update: added /Bastille - Oblivion.ogg
+2025-03-31T18:59:58 update: added /We The Kings - Queen of Hearts.ogg
+2025-03-31T18:59:58 update: added /Lérica - Hijos Contigo.ogg
+2025-03-31T18:59:58 update: added /Andy Grammer - Pushing.ogg
+2025-03-31T18:59:58 update: added /Zac Efron - Rewrite The Stars.ogg
+2025-03-31T18:59:58 update: added /Carlos Sadness - Chocolate y Nata.ogg
+2025-03-31T18:59:58 update: added /JVKE - this is what falling out of love feels like.ogg
+2025-03-31T18:59:58 update: added /While She Sleeps - Silence Speaks (feat. Oli Sykes).ogg
+2025-03-31T18:59:58 update: added /DJ Elements - Reggaeton Remix.ogg
+2025-03-31T18:59:58 update: added /Fall Out Boy - Champion.ogg
+2025-03-31T18:59:58 update: added /Ingratax - París.ogg
+2025-03-31T18:59:58 update: added /Motion City Soundtrack - This Is For Real.ogg
+2025-03-31T18:59:58 update: added /Bohnes - Guns and Roses.ogg
+2025-03-31T18:59:58 update: added /Eminem - River (feat. Ed Sheeran).ogg
+2025-03-31T18:59:58 update: added /LÚA - Te Prometo.ogg
+2025-03-31T18:59:58 update: added /Fall Out Boy - My Songs Know What You Did In The Dark (Light Em Up).ogg
+2025-03-31T18:59:58 update: added /grandson - Blood __ Water.ogg
+2025-03-31T18:59:58 update: added /Vance Joy - Riptide.ogg
+2025-03-31T18:59:58 update: added /Abraham GÜ - No Eramos Nada.ogg
+2025-03-31T18:59:58 update: added /Neck Deep - Where Do We Go When We Go.ogg
+2025-03-31T18:59:58 update: added /Twenty One Pilots - Chlorine (Mexico City).ogg
+2025-03-31T18:59:58 update: added /Bastille - Weight Of Living, Pt. II.ogg
+2025-03-31T18:59:58 update: added /AJR - 100 Bad Days.ogg
+2025-03-31T18:59:58 update: added /Galantis - Bones (feat. OneRepublic).ogg
+2025-03-31T18:59:58 update: added /Guaynaa - Monterrey.ogg
+2025-03-31T18:59:58 update: added /La Isla Centeno - Aquí.ogg
+2025-03-31T18:59:58 update: added /Buhos - T'he Trobat a Faltar.ogg
+2025-03-31T18:59:58 update: added /The Kid LAROI - STAY (with Justin Bieber).ogg
+2025-03-31T18:59:58 update: added /Coldplay - Viva La Vida.ogg
+2025-03-31T18:59:58 update: added /Queen - Seven Seas Of Rhye.ogg
+2025-03-31T18:59:58 update: added /Cheat Codes - Feels Great (feat. Fetty Wap & CVBZ).ogg
+2025-03-31T18:59:58 update: added /John Legend - All of Me.ogg
+2025-03-31T18:59:58 update: added /Bastille - The Silence - Bonus Track.ogg
+2025-03-31T18:59:58 update: added /Imagine Dragons - I Bet My Life.ogg
+2025-03-31T18:59:58 update: added /Imagine Dragons - Bad Liar.ogg
+2025-03-31T18:59:58 update: added /MyKey - Runaway.ogg
+2025-03-31T18:59:58 update: added /Camilo - Vida de Rico.ogg
+2025-03-31T18:59:58 update: added /Micro TDH - EL TREN.ogg
+2025-03-31T18:59:58 update: added /NEFFEX - Memories.ogg
+2025-03-31T18:59:58 update: added /La La Love You - El Fin del Mundo.ogg
+2025-03-31T18:59:58 update: added /Bastille - Pompeii.ogg
+2025-03-31T18:59:58 update: added /Mumford & Sons - Awake My Soul.ogg
+2025-03-31T18:59:58 update: added /FMK - AYNEA REMIX.ogg
+2025-03-31T18:59:58 update: added /Marshmello - Here With Me.ogg
+2025-03-31T18:59:58 update: added /BackPaccr - Mountaintop.ogg
+2025-03-31T18:59:58 update: added /Bad Suns - Off She Goes.ogg
+2025-03-31T18:59:58 update: added /Javypablo - Quedaremos.ogg
+2025-03-31T18:59:58 update: added /KAROL G - LOCATION.ogg
+2025-03-31T18:59:58 update: added /Issam Alnajjar - Si Tu Vuelas - Hadal Ahbek [Alok Remix].ogg
+2025-03-31T18:59:58 update: added /Falling In Reverse - Champion.ogg
+2025-03-31T18:59:58 update: added /Howie Day - Collide - Acoustic Version.ogg
+2025-03-31T18:59:58 update: added /Canal RCN - BAILA CONMIGO (HASTA QUE LA PLATA NOS SEPARE).ogg
+2025-03-31T18:59:58 update: added /Bad Bunny - De Museo.ogg
+2025-03-31T18:59:58 update: added /CNCO - Reggaetón Lento (Bailemos).ogg
+2025-03-31T18:59:58 update: added /Imagine Dragons - Start Over.ogg
+2025-03-31T18:59:58 update: added /Tan Bionica - Beautiful.ogg
+2025-03-31T18:59:58 update: added /Mora - Volando - Remix.ogg
+2025-03-31T18:59:58 update: added /Major Lazer - Light It Up - Remix.ogg
+2025-03-31T18:59:58 update: added /Elektronomia - Sparks.ogg
+2025-03-31T18:59:58 update: added /Lil Wayne - Sucker for Pain (with Wiz Khalifa, Imagine Dragons, Logic & Ty Dolla $ign feat. X Ambassadors).ogg
+2025-03-31T18:59:58 update: added /X Ambassadors - Renegades.ogg
+2025-03-31T18:59:58 update: added /Eminem - Till I Collapse.ogg
+2025-03-31T18:59:58 update: added /Kodaline - Hide and Seek.ogg
+2025-03-31T18:59:58 update: added /League of Legends - Raise Up The Lights (2018 All-Star Event).ogg
+2025-03-31T18:59:58 update: added /Bug Hunter - Be Glad I Love You (Go to Bed).ogg
+2025-03-31T18:59:58 update: added /Twenty One Pilots - Heathens.ogg
+2025-03-31T18:59:58 update: added /Steve Aoki - Pretender (feat. Lil Yachty & AJR).ogg
+2025-03-31T18:59:58 update: added /The Script - Superheroes.ogg
+2025-03-31T18:59:58 update: added /Queen - Bicycle Race.ogg
+2025-03-31T18:59:58 update: added /Papa Ya - Outta Here (feat. Con Bro Chill).ogg
+2025-03-31T18:59:58 update: added /AJR - Yes I'm A Mess.ogg
+2025-03-31T18:59:58 update: added /Mark Ronson - Uptown Funk (feat. Bruno Mars).ogg
+2025-03-31T18:59:58 update: added /BANNERS - Got It In You - Acoustic.ogg
+2025-03-31T18:59:58 update: added /Imagine Dragons - Release.ogg
+2025-03-31T18:59:58 update: added /Juanmi Parreño - Cuando Tengamos 80.ogg
+2025-03-31T18:59:58 update: added /Jason Derulo - Trumpets.ogg
+2025-03-31T18:59:58 update: added /Party in Backyard - Bitch Lasagna.ogg
+2025-03-31T18:59:58 update: added /Vince Staples - Opps (with Yugen Blakrok).ogg
+2025-03-31T18:59:58 update: added /Nio Garcia - AM.ogg
+2025-03-31T18:59:58 update: added /Queen - Another One Bites The Dust.ogg
+2025-03-31T18:59:58 update: added /Ed Sheeran & Justin Bieber - I Don't Care (with Justin Bieber).ogg
+2025-03-31T18:59:58 update: added /Javi Eloy - Loco Enamorado.ogg
+2025-03-31T18:59:58 update: added /AJR - Overture.ogg
+2025-03-31T18:59:58 update: added /Twenty One Pilots - The Judge.ogg
+2025-03-31T18:59:58 update: added /for KING & COUNTRY - Burn The Ships.ogg
+2025-03-31T18:59:58 update: added /Juan Gabriel - No Tengo Dinero.ogg
+2025-03-31T18:59:58 update: added /Flo Rida - Good Feeling.ogg
+2025-03-31T18:59:58 update: added /Panic! At The Disco - Collar Full.ogg
+2025-03-31T18:59:58 update: added /Lauri Garcia - Miel.ogg
+2025-03-31T18:59:58 update: added /Rolex Quintana - No me voy a detener.ogg
+2025-03-31T18:59:58 update: added /AJR - Three-Thirty.ogg
+2025-03-31T18:59:58 update: added /Twenty One Pilots - Car Radio.ogg
+2025-03-31T18:59:58 update: added /Capital Kings - You'll Never Be Alone.ogg
+2025-03-31T18:59:58 update: added /Getter Jaani - Rockefeller Street.ogg
+2025-03-31T18:59:58 update: added /JVKE - this is what heartbreak feels like.ogg
+2025-03-31T18:59:58 update: added /Train - Drive By.ogg
+2025-03-31T18:59:58 update: added /Matt Maeson - Cringe.ogg
+2025-03-31T18:59:58 update: added /AJR - Birthday Party.ogg
+2025-03-31T18:59:58 update: added /Post Malone - Congratulations.ogg
+2025-03-31T18:59:58 update: added /Fall Out Boy - Centuries.ogg
+2025-03-31T18:59:58 update: added /American Authors - Say Amen (feat. Billy Raffoul).ogg
+2025-03-31T18:59:58 update: added /Shawn Mendes - Never Be Alone.ogg
+2025-03-31T18:59:58 update: added /Natalie Taylor - Surrender.ogg
+2025-03-31T18:59:58 update: added /Andy Grammer - Honey, I'm Good..ogg
+2025-03-31T18:59:58 update: added /Bastille - Flaws.ogg
+2025-03-31T18:59:58 update: added /Imagine Dragons - Thunder _ Young Dumb & Broke (with Khalid) - Medley.ogg
+2025-03-31T18:59:58 update: added /Kendall Peña - Tu Canción.ogg
+2025-03-31T18:59:58 update: added /Karina y Marina - Gemelas y Estrellas.ogg
+2025-03-31T18:59:58 update: added /Ed Sheeran - I Don't Care (with Justin Bieber).ogg
+2025-03-31T18:59:58 update: added /fun. - Be Calm.ogg
+2025-03-31T18:59:58 update: added /Panic! At The Disco - This Is Gospel.ogg
+2025-03-31T18:59:58 update: added /Imagine Dragons - Whatever It Takes.ogg
+2025-03-31T18:59:58 update: added /Neon Trees - Everybody Talks.ogg
+2025-03-31T18:59:58 update: added /Sleeping Wolf - New Kings.ogg
+2025-03-31T18:59:58 update: added /Diego Valdés - 4 Noches.ogg
+2025-03-31T18:59:58 update: added /Imagine Dragons - Friction.ogg
+2025-03-31T18:59:58 update: added /AJR - Beats.ogg
+2025-03-31T18:59:58 update: added /AJR - Bud Like You.ogg
+2025-03-31T18:59:58 update: added /Macklemore - Ain't Gonna Die Tonight (feat. Eric Nally).ogg
+2025-03-31T18:59:58 update: added /Manuel Turizo - Amor en Coma.ogg
+2025-03-31T18:59:58 update: added /HAZRD - Waiting.ogg
+2025-03-31T18:59:58 update: added /Electric Light Orchestra - Mr. Blue Sky.ogg
+2025-03-31T18:59:59 update: added /Backstreet Boys - I Want It That Way.ogg
+2025-03-31T18:59:59 update: added /NateWantsToBattle - Branded.ogg
+2025-03-31T18:59:59 update: added /Eminem - Greatest.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Next To Me.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Who We Are.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - I Don’t Know Why.ogg
+2025-03-31T18:59:59 update: added /Fuego - Una Vaina Loca.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Hopeless Opus.ogg
+2025-03-31T18:59:59 update: added /Morat - Segundos Platos.ogg
+2025-03-31T18:59:59 update: added /CNCO - Llegaste Tú.ogg
+2025-03-31T18:59:59 update: added /Bastille - What Would You Do.ogg
+2025-03-31T18:59:59 update: added /Elijah N - Stick Together.ogg
+2025-03-31T18:59:59 update: added /Ed Maverick - Fuentes de Ortiz.ogg
+2025-03-31T18:59:59 update: added /Twenty One Pilots - Pet Cheetah.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Amsterdam.ogg
+2025-03-31T18:59:59 update: added /Migrantes - Noche de Party.ogg
+2025-03-31T18:59:59 update: added /The Script - Flares.ogg
+2025-03-31T18:59:59 update: added /Grace VanderWaal - I Don't Know My Name.ogg
+2025-03-31T18:59:59 update: added /Enyer Corwin - Me Contagié, Vol. 2.ogg
+2025-03-31T18:59:59 update: added /Queen - We Are The Champions.ogg
+2025-03-31T18:59:59 update: added /Bad Bunny - Un Ratito.ogg
+2025-03-31T18:59:59 update: added /Queen - Don't Stop Me Now.ogg
+2025-03-31T18:59:59 update: added /Rich Music LTD - Quizas.ogg
+2025-03-31T18:59:59 update: added /Tones And I - Dance Monkey.ogg
+2025-03-31T18:59:59 update: added /American Authors - Best Day Of My Life.ogg
+2025-03-31T18:59:59 update: added /Bastille - 4AM.ogg
+2025-03-31T18:59:59 update: added /fun. - We Are Young (feat. Janelle Monáe).ogg
+2025-03-31T18:59:59 update: added /KAROL G - Tusa.ogg
+2025-03-31T18:59:59 update: added /Sia - Cheap Thrills.ogg
+2025-03-31T18:59:59 update: added /The Wombats - Lemon to a Knife Fight.ogg
+2025-03-31T18:59:59 update: added /Bad Bunny - HACIENDO QUE ME AMAS.ogg
+2025-03-31T18:59:59 update: added /State Champs - Dead and Gone.ogg
+2025-03-31T18:59:59 update: added /zzoilo - Mamá.ogg
+2025-03-31T18:59:59 update: added /Macklemore - NO BAD DAYS (feat. Collett).ogg
+2025-03-31T18:59:59 update: added /Loren Allred - Never Enough.ogg
+2025-03-31T18:59:59 update: added /Siete de Picas - Palm Beach.ogg
+2025-03-31T18:59:59 update: added /Macklemore - Corner Store (feat. Dave B & Travis Thompson).ogg
+2025-03-31T18:59:59 update: added /AJR - Finale (Can't Wait To See What You Do Next).ogg
+2025-03-31T18:59:59 update: added /Jorge Blanco - Escondida.ogg
+2025-03-31T18:59:59 update: added /Drake Bell - Fuego Lento.ogg
+2025-03-31T18:59:59 update: added /Post Malone - Chemical.ogg
+2025-03-31T18:59:59 update: added /Bad Bunny - Yonaguni.ogg
+2025-03-31T18:59:59 update: added /daniel sabater - 2010.ogg
+2025-03-31T18:59:59 update: added /Loud Forest - I'm Not Your Girl.ogg
+2025-03-31T18:59:59 update: added /Bastille - Weight Of Living, Pt. I - Bonus Track.ogg
+2025-03-31T18:59:59 update: added /Panic! At The Disco - Emperor's New Clothes.ogg
+2025-03-31T18:59:59 update: added /Alan Walker - Darkside.ogg
+2025-03-31T18:59:59 update: added /Dirtyphonics - Watch Out (feat. Ragga Twins).ogg
+2025-03-31T18:59:59 update: added /Shawn Mendes - If I Can't Have You.ogg
+2025-03-31T18:59:59 update: added /Abraham Mateo - Me Vuelvo Loco.ogg
+2025-03-31T18:59:59 update: added /OneRepublic - Feel Again.ogg
+2025-03-31T18:59:59 update: added /Kesha - This Is Me (From the Greatest Showman).ogg
+2025-03-31T18:59:59 update: added /Forest Blakk - Love Me.ogg
+2025-03-31T18:59:59 update: added /Bad Bunny - A Tu Merced.ogg
+2025-03-31T18:59:59 update: added /Sech - Relación - Remix.ogg
+2025-03-31T18:59:59 update: added /AJR - Call My Dad.ogg
+2025-03-31T18:59:59 update: added /Rudimental - These Days (feat. Jess Glynne, Macklemore & Dan Caplen).ogg
+2025-03-31T18:59:59 update: added /Andrew McMahon in the Wilderness - Fire Escape.ogg
+2025-03-31T18:59:59 update: added /Rochy RD - Ella No Es Tuya - Remix.ogg
+2025-03-31T18:59:59 update: added /Flo Rida - My House.ogg
+2025-03-31T18:59:59 update: added /Ozuna - Solita.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - It Comes Back To You.ogg
+2025-03-31T18:59:59 update: added /Marshmello - One Thing Right.ogg
+2025-03-31T18:59:59 update: added /Bastille - Joy.ogg
+2025-03-31T18:59:59 update: added /Queen - Killer Queen.ogg
+2025-03-31T18:59:59 update: added /Deba - Verano.ogg
+2025-03-31T18:59:59 update: added /El Vega - Te Encontre.ogg
+2025-03-31T18:59:59 update: added /El Vega Life - Pa Vivirla.ogg
+2025-03-31T18:59:59 update: added /Bastille - Laura Palmer.ogg
+2025-03-31T18:59:59 update: added /TINI - Miénteme.ogg
+2025-03-31T18:59:59 update: added /Bastille - These Streets.ogg
+2025-03-31T18:59:59 update: added /AJR - Dear Winter.ogg
+2025-03-31T18:59:59 update: added /CNCO - Volverte a Ver.ogg
+2025-03-31T18:59:59 update: added /Bad Bunny - TE MUDASTE.ogg
+2025-03-31T18:59:59 update: added /Avicii - Wake Me Up.ogg
+2025-03-31T18:59:59 update: added /Bastille - Million Pieces.ogg
+2025-03-31T18:59:59 update: added /Kings of Leon - Waste A Moment.ogg
+2025-03-31T18:59:59 update: added /Bad Bunny - Callaita.ogg
+2025-03-31T18:59:59 update: added /Aitana - + (MÁS).ogg
+2025-03-31T18:59:59 update: added /TOTO - Africa.ogg
+2025-03-31T18:59:59 update: added /Macklemore - LOST_SUN COMES UP (feat. Jackson Lee Morgan).ogg
+2025-03-31T18:59:59 update: added /Post Malone - Psycho (feat. Ty Dolla $ign).ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Believer.ogg
+2025-03-31T18:59:59 update: added /Dennis Arana - Voy a Estar Bien.ogg
+2025-03-31T18:59:59 update: added /Electric Light Orchestra - Don't Bring Me Down.ogg
+2025-03-31T18:59:59 update: added /American Authors - I'm Born To Run.ogg
+2025-03-31T18:59:59 update: added /Kodaline - All I Want.ogg
+2025-03-31T18:59:59 update: added /Loud Forest - Wake Up.ogg
+2025-03-31T18:59:59 update: added /Grant Gustin - Runnin' Home to You.ogg
+2025-03-31T18:59:59 update: added /Pentatonix - Hallelujah.ogg
+2025-03-31T18:59:59 update: added /AJR - Weak.ogg
+2025-03-31T18:59:59 update: added /Reik - A Un Paso De La Luna - Remix.ogg
+2025-03-31T18:59:59 update: added /Charli XCX - After the Afterparty (feat. Lil Yachty) - Alan Walker Remix.ogg
+2025-03-31T18:59:59 update: added /AJR - Karma.ogg
+2025-03-31T18:59:59 update: added /Danny Ocean - Fuera del mercado.ogg
+2025-03-31T18:59:59 update: added /Hens - Dos Días al Mes.ogg
+2025-03-31T18:59:59 update: added /Kayla Diamond - Carnival Hearts.ogg
+2025-03-31T18:59:59 update: added /Carlos Vives - Besos en Cualquier Horario.ogg
+2025-03-31T18:59:59 update: added /Andrekza - TÉ (feat. Carlos Sadness).ogg
+2025-03-31T18:59:59 update: added /Jonas Blue - Rise.ogg
+2025-03-31T18:59:59 update: added /Paolo Agamio - CONTIGO.ogg
+2025-03-31T18:59:59 update: added /Bad Bunny - DÁKITI.ogg
+2025-03-31T18:59:59 update: added /Bala - Sirena.ogg
+2025-03-31T18:59:59 update: added /Luan Santana - MORENA.ogg
+2025-03-31T18:59:59 update: added /Khalid - Location.ogg
+2025-03-31T18:59:59 update: added /AJR - World's Smallest Violin.ogg
+2025-03-31T18:59:59 update: added /José Esparza - Me Hubiera Gustado.ogg
+2025-03-31T18:59:59 update: added /Luis Fonsi - Bésame.ogg
+2025-03-31T18:59:59 update: added /Sergi - Seguro Te Pierdo.ogg
+2025-03-31T18:59:59 update: added /Galantis - No Money.ogg
+2025-03-31T18:59:59 update: added /Dirty Heads - Vacation.ogg
+2025-03-31T18:59:59 update: added /Danny Ocean - Dorito & Coca-Cola.ogg
+2025-03-31T18:59:59 update: added /benny blanco - Eastside (with Halsey & Khalid).ogg
+2025-03-31T18:59:59 update: added /EMJAY - Feelin’ U.ogg
+2025-03-31T18:59:59 update: added /Luh Kel - Wrong.ogg
+2025-03-31T18:59:59 update: added /Eslabon Armado - Ella Baila Sola.ogg
+2025-03-31T18:59:59 update: added /DJ Snake - Let Me Love You.ogg
+2025-03-31T18:59:59 update: added /BANNERS - Empires On Fire - Acoustic.ogg
+2025-03-31T18:59:59 update: added /Blackway - What's Up Danger (with Black Caviar).ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - On Top Of The World.ogg
+2025-03-31T18:59:59 update: added /Katy McAllister - Real Love.ogg
+2025-03-31T18:59:59 update: added /Macklemore & Ryan Lewis - Can't Hold Us (feat. Ray Dalton).ogg
+2025-03-31T18:59:59 update: added /OneRepublic - Preacher.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Battle Cry.ogg
+2025-03-31T18:59:59 update: added /Los Claxons - Sayonara.ogg
+2025-03-31T18:59:59 update: added /BANNERS - Someone To You.ogg
+2025-03-31T18:59:59 update: added /Enrique Iglesias - ME PASE (feat. Farruko).ogg
+2025-03-31T18:59:59 update: added /Jesse & Joy - Respirar.ogg
+2025-03-31T18:59:59 update: added /Sie7e - Tengo Tu Love.ogg
+2025-03-31T18:59:59 update: added /King Princess - 1950.ogg
+2025-03-31T18:59:59 update: added /Matthew Parker - Adventure.ogg
+2025-03-31T18:59:59 update: added /The Tyets - Menorca.ogg
+2025-03-31T18:59:59 update: added /Marc Seguí - Tiroteo - Remix.ogg
+2025-03-31T18:59:59 update: added /zzoilo - Menta.ogg
+2025-03-31T18:59:59 update: added /Yøuth - Someone New.ogg
+2025-03-31T18:59:59 update: added /Bad Bunny - Si Estuviésemos Juntos.ogg
+2025-03-31T18:59:59 update: added /zzoilo - Matches.ogg
+2025-03-31T18:59:59 update: added /Hearts & Colors - LA On A Saturday Night.ogg
+2025-03-31T18:59:59 update: added /Christian French - By Myself.ogg
+2025-03-31T18:59:59 update: added /Edward Sharpe & The Magnetic Zeros - Home.ogg
+2025-03-31T18:59:59 update: added /Lou Cornago - Te Echo de Menos.ogg
+2025-03-31T18:59:59 update: added /Los Tigres Del Norte - Qué Tal Si Eres Tu.ogg
+2025-03-31T18:59:59 update: added /Andy Grammer - Smoke Clears.ogg
+2025-03-31T18:59:59 update: added /Ron Pope - A Drop in the Ocean.ogg
+2025-03-31T18:59:59 update: added /littleDEATH - Cheap Beer and Nicotine.ogg
+2025-03-31T18:59:59 update: added /Marmi - Tu Foto Del DNI.ogg
+2025-03-31T18:59:59 update: added /Europe - The Final Countdown.ogg
+2025-03-31T18:59:59 update: added /George Ezra - Shotgun.ogg
+2025-03-31T18:59:59 update: added /Maroon 5 - Maps.ogg
+2025-03-31T18:59:59 update: added /Fall Out Boy - Uma Thurman.ogg
+2025-03-31T18:59:59 update: added /OneRepublic - I Lived.ogg
+2025-03-31T18:59:59 update: added /Francely Abreuu - neverland.ogg
+2025-03-31T18:59:59 update: added /Martin Garrix - There for You.ogg
+2025-03-31T18:59:59 update: added /Farruko - Pepas.ogg
+2025-03-31T18:59:59 update: added /Hugh Jackman - The Other Side.ogg
+2025-03-31T18:59:59 update: added /Calvin Harris - This Is What You Came For.ogg
+2025-03-31T18:59:59 update: added /+Músicas - Diamante Salvaje - Día Internacional de la Mujer.ogg
+2025-03-31T18:59:59 update: added /Fall Out Boy - Irresistible.ogg
+2025-03-31T18:59:59 update: added /Martin Garrix - Summer Days (feat. Macklemore & Patrick Stump of Fall Out Boy).ogg
+2025-03-31T18:59:59 update: added /Twenty One Pilots - Ride.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Tiptoe.ogg
+2025-03-31T18:59:59 update: added /OneRepublic - Counting Stars.ogg
+2025-03-31T18:59:59 update: added /Panic! At The Disco - High Hopes.ogg
+2025-03-31T18:59:59 update: added /Unkle Adams - The Underdog.ogg
+2025-03-31T18:59:59 update: added /Sofía Carmona - Alejandro.ogg
+2025-03-31T18:59:59 update: added /Hugh Jackman - The Greatest Show.ogg
+2025-03-31T18:59:59 update: added /Marshmello - Numb.ogg
+2025-03-31T18:59:59 update: added /Fran Argiro - Si Me Tomo una Cerveza.ogg
+2025-03-31T18:59:59 update: added /Edith Whiskers - Home.ogg
+2025-03-31T18:59:59 update: added /The Heydaze - New Religion.ogg
+2025-03-31T18:59:59 update: added /DJ Khalil - Elevate (feat. Denzel Curry, YBN Cordae, SwaVay, Trevor Rich).ogg
+2025-03-31T18:59:59 update: added /Panic! At The Disco - Don't Threaten Me with a Good Time.ogg
+2025-03-31T18:59:59 update: added /Train - Hey, Soul Sister.ogg
+2025-03-31T18:59:59 update: added /Ed Sheeran - Shape of You.ogg
+2025-03-31T18:59:59 update: added /Foster The People - Pumped Up Kicks.ogg
+2025-03-31T18:59:59 update: added /The Script - Paint the Town Green.ogg
+2025-03-31T18:59:59 update: added /ARON - Nieve.ogg
+2025-03-31T18:59:59 update: added /OneRepublic - Human.ogg
+2025-03-31T18:59:59 update: added /AJR - The Good Part.ogg
+2025-03-31T18:59:59 update: added /WOS - MELÓN VINO.ogg
+2025-03-31T18:59:59 update: added /Dean Lewis - Waves.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Cha-Ching (Till We Grow Older).ogg
+2025-03-31T18:59:59 update: added /Welcome 2 Chiraq - I'm Da Man.ogg
+2025-03-31T18:59:59 update: added /Queen - I Want To Break Free - Single Version.ogg
+2025-03-31T18:59:59 update: added /Peso Pluma - PRC.ogg
+2025-03-31T18:59:59 update: added /Austyn Johnson - A Million Dreams (Reprise).ogg
+2025-03-31T18:59:59 update: added /AJR - Normal.ogg
+2025-03-31T18:59:59 update: added /Quiròfan - Una Mica Més.ogg
+2025-03-31T18:59:59 update: added /Gera MX - Botella Tras Botella.ogg
+2025-03-31T18:59:59 update: added /zzoilo - Mon Amour - Remix.ogg
+2025-03-31T18:59:59 update: added /Dean Lewis - 7 Minutes.ogg
+2025-03-31T18:59:59 update: added /Andy Grammer - Sinner.ogg
+2025-03-31T18:59:59 update: added /Alan Walker - Fade.ogg
+2025-03-31T18:59:59 update: added /Manuel Medrano - Nenita.ogg
+2025-03-31T18:59:59 update: added /Pablo Alborán - Saturno.ogg
+2025-03-31T18:59:59 update: added /Justin Quiles - Loco.ogg
+2025-03-31T18:59:59 update: added /Half the Animal - Babylon.ogg
+2025-03-31T18:59:59 update: added /Twenty One Pilots - Tear in My Heart.ogg
+2025-03-31T18:59:59 update: added /Anne-Marie - 2002.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Nothing Left To Say _ Rocks.ogg
+2025-03-31T18:59:59 update: added /David Rees - De Ellos Aprendí.ogg
+2025-03-31T18:59:59 update: added /Elgate feat. Spektrem - Shine.ogg
+2025-03-31T18:59:59 update: added /Why Don't We - Unbelievable.ogg
+2025-03-31T18:59:59 update: added /Kygo - Stranger Things (feat. OneRepublic) - Alan Walker Remix.ogg
+2025-03-31T18:59:59 update: added /Bastille - Get Home.ogg
+2025-03-31T18:59:59 update: added /Eminem - Lucky You (feat. Joyner Lucas).ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Yesterday.ogg
+2025-03-31T18:59:59 update: added /AJR - Let the Games Begin.ogg
+2025-03-31T18:59:59 update: added /Sebastian Yatra - Pareja Del Año.ogg
+2025-03-31T18:59:59 update: added /The Vamps - Somebody To You.ogg
+2025-03-31T18:59:59 update: added /Journey - Don't Stop Believin'.ogg
+2025-03-31T18:59:59 update: added /MKTO - Shoulda Known Better.ogg
+2025-03-31T18:59:59 update: added /GROUPLOVE - Colours.ogg
+2025-03-31T18:59:59 update: added /AJR - No Grass Today.ogg
+2025-03-31T18:59:59 update: added /AJR - Netflix Trip.ogg
+2025-03-31T18:59:59 update: added /Queen - You're My Best Friend.ogg
+2025-03-31T18:59:59 update: added /Queen - Radio Ga Ga.ogg
+2025-03-31T18:59:59 update: added /Cage The Elephant - Ain't No Rest for the Wicked.ogg
+2025-03-31T18:59:59 update: added /Macklemore - Willy Wonka (feat. Offset).ogg
+2025-03-31T18:59:59 update: added /Danny Ocean - Swing.ogg
+2025-03-31T18:59:59 update: added /Eminem - Killshot.ogg
+2025-03-31T18:59:59 update: added /Nicky Youre - Sunroof.ogg
+2025-03-31T18:59:59 update: added /AJR - Don't Throw Out My Legos.ogg
+2025-03-31T18:59:59 update: added /Bastille - Overjoyed.ogg
+2025-03-31T18:59:59 update: added /Journey - Separate Ways (Worlds Apart).ogg
+2025-03-31T18:59:59 update: added /Avicii - SOS (feat. Aloe Blacc).ogg
+2025-03-31T18:59:59 update: added /The Vamps - Just My Type.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Underdog.ogg
+2025-03-31T18:59:59 update: added /JVKE - this is what falling in love feels like - Leon Leiden Remix.ogg
+2025-03-31T18:59:59 update: added /Why Don't We - I Don't Belong In This Club.ogg
+2025-03-31T18:59:59 update: added /Mike Perry - The Ocean (feat. Shy Martin).ogg
+2025-03-31T18:59:59 update: added /AJR - Next Up Forever.ogg
+2025-03-31T18:59:59 update: added /Bastille - Quarter Past Midnight.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - I’ll Make It Up To You.ogg
+2025-03-31T18:59:59 update: added /zzoilo - Mon Amour.ogg
+2025-03-31T18:59:59 update: added /Rauw Alejandro - Desesperados.ogg
+2025-03-31T18:59:59 update: added /Fall Out Boy - Immortals.ogg
+2025-03-31T18:59:59 update: added /J. Cole - MIDDLE CHILD.ogg
+2025-03-31T18:59:59 update: added /Álvaro De Luna - Juramento eterno de sal.ogg
+2025-03-31T18:59:59 update: added /Don Omar - No Sigue Modas Aka Ella No Sigue Modas.ogg
+2025-03-31T18:59:59 update: added /Camilo - Pesadilla.ogg
+2025-03-31T18:59:59 update: added /Oliver Anthony Music - Rich Men North of Richmond.ogg
+2025-03-31T18:59:59 update: added /Alan Walker - The Spectre.ogg
+2025-03-31T18:59:59 update: added /Michael Bublé - I Believe in You.ogg
+2025-03-31T18:59:59 update: added /Journey - Any Way You Want It.ogg
+2025-03-31T18:59:59 update: added /Duckwrth - Start a Riot.ogg
+2025-03-31T18:59:59 update: added /TheFatRat - Fly Away.ogg
+2025-03-31T18:59:59 update: added /Papus - 4 Estaciones.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Monster.ogg
+2025-03-31T18:59:59 update: added /Why Don't We - Big Plans.ogg
+2025-03-31T18:59:59 update: added /Alan Walker - Sky.ogg
+2025-03-31T18:59:59 update: added /Alan Walker - Lost Control.ogg
+2025-03-31T18:59:59 update: added /Alan Walker - Alone.ogg
+2025-03-31T18:59:59 update: added /Don Diablo - You Can't Change Me.ogg
+2025-03-31T18:59:59 update: added /Benson Boone - Beautiful Things.ogg
+2025-03-31T18:59:59 update: added /KYLE - Playinwitme (feat. Kehlani).ogg
+2025-03-31T18:59:59 update: added /Daya - New.ogg
+2025-03-31T18:59:59 update: added /Loren Allred - Never Enough (Reprise).ogg
+2025-03-31T18:59:59 update: added /Post Malone - Better Now.ogg
+2025-03-31T18:59:59 update: added /Eminem - Love The Way You Lie.ogg
+2025-03-31T18:59:59 update: added /AJR - I'm Not Famous.ogg
+2025-03-31T18:59:59 update: added /Journey - Open Arms.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Dream.ogg
+2025-03-31T18:59:59 update: added /Sebastian Yatra - Melancólicos Anónimos.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Summer.ogg
+2025-03-31T18:59:59 update: added /Jesse & Joy - Dueles.ogg
+2025-03-31T18:59:59 update: added /Pharrell Williams - Happy.ogg
+2025-03-31T18:59:59 update: added /The Chainsmokers - Paris.ogg
+2025-03-31T18:59:59 update: added /The Chainsmokers - Closer.ogg
+2025-03-31T18:59:59 update: added /zzoilo - Superman.ogg
+2025-03-31T18:59:59 update: added /Humbe - EL POETA.ogg
+2025-03-31T18:59:59 update: added /The Wanted - Glad You Came.ogg
+2025-03-31T18:59:59 update: added /MKTO - Just Imagine It.ogg
+2025-03-31T18:59:59 update: added /Hansel Casty - Baby Tu Me Encantas - Spanish Version.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Every Night.ogg
+2025-03-31T18:59:59 update: added /Morat - Cómo Te Atreves.ogg
+2025-03-31T18:59:59 update: added /Alan Walker - I Don't Wanna Go.ogg
+2025-03-31T18:59:59 update: added /Mau y Ricky - 3 de La Mañana - con Sebastián Yatra & Mora.ogg
+2025-03-31T18:59:59 update: added /Jon Bellion - Maybe IDK.ogg
+2025-03-31T18:59:59 update: added /Bishop Briggs - Dream - Acoustic.ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Rise Up.ogg
+2025-03-31T18:59:59 update: added /KONGOS - Come with Me Now.ogg
+2025-03-31T18:59:59 update: added /Taburete - Calçots & Mangos (feat. Jósean Log).ogg
+2025-03-31T18:59:59 update: added /Why Don't We - Hooked.ogg
+2025-03-31T18:59:59 update: added /Daddy Yankee - RUMBATÓN.ogg
+2025-03-31T18:59:59 update: added /Shawn Mendes - In My Blood.ogg
+2025-03-31T18:59:59 update: added /Charlie Puth - Attention.ogg
+2025-03-31T18:59:59 update: added /Avi Kaplan - Change on the Rise.ogg
+2025-03-31T18:59:59 update: added /LEX - Lo Hice por Ti.ogg
+2025-03-31T18:59:59 update: added /Bad Bunny - Me Porto Bonito.ogg
+2025-03-31T18:59:59 update: added /Bring Me The Horizon - True Friends.ogg
+2025-03-31T18:59:59 update: added /Fall Out Boy - Young And Menace.ogg
+2025-03-31T18:59:59 update: added /Queen - Fat Bottomed Girls.ogg
+2025-03-31T18:59:59 update: added /Camila Cabello - Havana (feat. Young Thug).ogg
+2025-03-31T18:59:59 update: added /Hayd - Superhero.ogg
+2025-03-31T18:59:59 update: added /Drake - In My Feelings.ogg
+2025-03-31T18:59:59 update: added /Keala Settle - This Is Me.ogg
+2025-03-31T18:59:59 update: added /ELO - Sweet Talking Woman - Live.ogg
+2025-03-31T18:59:59 update: added /Of Monsters and Men - Little Talks.ogg
+2025-03-31T18:59:59 update: added /Grace VanderWaal - Escape My Mind.ogg
+2025-03-31T18:59:59 update: added /Jessie Reyez - Great One.ogg
+2025-03-31T18:59:59 update: added /Offset - Ric Flair Drip (with Metro Boomin).ogg
+2025-03-31T18:59:59 update: added /AJR - Wow, I'm Not Crazy.ogg
+2025-03-31T18:59:59 update: added /Fitz and The Tantrums - HandClap.ogg
+2025-03-31T18:59:59 update: added /AWOLNATION - Woman Woman.ogg
+2025-03-31T18:59:59 update: added /Capital Cities - Safe And Sound.ogg
+2025-03-31T18:59:59 update: added /Panic! At The Disco - Death of a Bachelor.ogg
+2025-03-31T18:59:59 update: added /Masketta Fall - Parachute.ogg
+2025-03-31T18:59:59 update: added /MARLENA - Me Sabe Mal.ogg
+2025-03-31T18:59:59 update: added /Talking Heads - Burning Down the House.ogg
+2025-03-31T18:59:59 update: added /Shawn Mendes - Stitches.ogg
+2025-03-31T18:59:59 update: added /OneRepublic - Apologize.ogg
+2025-03-31T18:59:59 update: added /Amy Shark - I Said Hi.ogg
+2025-03-31T18:59:59 update: added /Travis Scott - SICKO MODE.ogg
+2025-03-31T18:59:59 update: added /Samanta Duque - Amores.ogg
+2025-03-31T18:59:59 update: added /Bastille - Icarus.ogg
+2025-03-31T18:59:59 update: added /Twenty One Pilots - Chlorine.ogg
+2025-03-31T18:59:59 update: added /Khalid - Cold Blooded.ogg
+2025-03-31T18:59:59 update: added /Bleachers - Don't Take The Money.ogg
+2025-03-31T18:59:59 update: added /Fall Out Boy - The Phoenix.ogg
+2025-03-31T18:59:59 update: added /Selena Gomez - Wolves.ogg
+2025-03-31T18:59:59 update: added /Queen - Good Old Fashioned Lover Boy.ogg
+2025-03-31T18:59:59 update: added /Joji - Sanctuary.ogg
+2025-03-31T18:59:59 update: added /40 GRADOS - Mírame.ogg
+2025-03-31T18:59:59 update: added /Miike Snow - Genghis Khan.ogg
+2025-03-31T18:59:59 update: added /Violet Days - Your Girl - Remix.ogg
+2025-03-31T18:59:59 update: added /Alan Walker - All Falls Down (feat. Juliander).ogg
+2025-03-31T18:59:59 update: added /Nightcore - Monster (Dotexe Remix).ogg
+2025-03-31T18:59:59 update: added /Imagine Dragons - Warriors.ogg
+2025-03-31T18:59:59 update: added /Jason Mraz - Have It All.ogg
+2025-03-31T18:59:59 update: added /Eminem - Without Me.ogg
+2025-03-31T18:59:59 update: added /Guaynaa - Cumbia A La Gente.ogg
+2025-03-31T18:59:59 update: added /GOMZ - De Cristal.ogg
+2025-03-31T18:59:59 update: added /Disturbed - The Sound of Silence.ogg
+2025-03-31T18:59:59 update: added /zzoilo - Luces, Cámara, Acción.ogg
+2025-03-31T19:00:00 update: added /Eminem - Godzilla (feat. Juice WRLD).ogg
+2025-03-31T19:00:00 update: added /Coldplay - Fix You.ogg
+2025-03-31T19:00:00 update: added /Thea Hjelmeland - Hands Off.ogg
+2025-03-31T19:00:00 update: added /Alkilados - Monalisa.ogg
+2025-03-31T19:00:00 update: added /The Proclaimers - I'm Gonna Be (500 Miles).ogg
+2025-03-31T19:00:00 update: added /Queen - Somebody To Love.ogg
+2025-03-31T19:00:00 update: added /Halsey - Bad At Love.ogg
+2025-03-31T19:00:00 update: added /R. City - Locked Away (feat. Adam Levine).ogg
+2025-03-31T19:00:00 update: added /Los Legendarios - Fiel.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - The Fall.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - Thief.ogg
+2025-03-31T19:00:00 update: added /Hugh Jackman - Come Alive.ogg
+2025-03-31T19:00:00 update: added /Sech - 911.ogg
+2025-03-31T19:00:00 update: added /The Lumineers - Ophelia.ogg
+2025-03-31T19:00:00 update: added /Rauw Alejandro - Todo De Ti.ogg
+2025-03-31T19:00:00 update: added /KHEA - Loca Remix.ogg
+2025-03-31T19:00:00 update: added /Lil Peep - Falling Down - Bonus Track.ogg
+2025-03-31T19:00:00 update: added /Jack & Jack - No One Compares To You.ogg
+2025-03-31T19:00:00 update: added /Macklemore - Good Old Days (feat. Kesha).ogg
+2025-03-31T19:00:00 update: added /AJR - Sober Up.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - Polaroid.ogg
+2025-03-31T19:00:00 update: added /LAGOS - Mónaco.ogg
+2025-03-31T19:00:00 update: added /Steve Aoki - Are You Lonely (feat. ISÁK).ogg
+2025-03-31T19:00:00 update: added /GROUPLOVE - Ways to Go.ogg
+2025-03-31T19:00:00 update: added /The White Stripes - Seven Nation Army.ogg
+2025-03-31T19:00:00 update: added /Bad Bunny - LA NOCHE DE ANOCHE.ogg
+2025-03-31T19:00:00 update: added /Daddy Yankee - X ÚLTIMA VEZ.ogg
+2025-03-31T19:00:00 update: added /Labrinth - Misbehaving.ogg
+2025-03-31T19:00:00 update: added /Alvaro Soler - La Cintura.ogg
+2025-03-31T19:00:00 update: added /Eminem - Rap God.ogg
+2025-03-31T19:00:00 update: added /Ellie Goulding - Sixteen.ogg
+2025-03-31T19:00:00 update: added /Ellie Goulding - Close To Me (with Diplo) (feat. Swae Lee).ogg
+2025-03-31T19:00:00 update: added /llvna - Tu lista de Spotify.ogg
+2025-03-31T19:00:00 update: added /ZAYN - Dusk Till Dawn (feat. Sia) - Radio Edit.ogg
+2025-03-31T19:00:00 update: added /Macklemore - Marmalade (feat. Lil Yachty).ogg
+2025-03-31T19:00:00 update: added /George Ezra - Hold My Girl.ogg
+2025-03-31T19:00:00 update: added /Jon Bellion - Ungrateful Eyes.ogg
+2025-03-31T19:00:00 update: added /Llane - Alcancía.ogg
+2025-03-31T19:00:00 update: added /Vince Staples - Home.ogg
+2025-03-31T19:00:00 update: added /OneRepublic - If I Lose Myself.ogg
+2025-03-31T19:00:00 update: added /White Comic - This Aint The End Of Me.ogg
+2025-03-31T19:00:00 update: added /OneRepublic - Marchin On.ogg
+2025-03-31T19:00:00 update: added /Luis Fonsi - Despacito.ogg
+2025-03-31T19:00:00 update: added /Kodaline - Hell Froze Over.ogg
+2025-03-31T19:00:00 update: added /James Arthur - Naked.ogg
+2025-03-31T19:00:00 update: added /AJR - Drama.ogg
+2025-03-31T19:00:00 update: added /Panic! At The Disco - Say Amen (Saturday Night).ogg
+2025-03-31T19:00:00 update: added /Jack & Jack - Closure.ogg
+2025-03-31T19:00:00 update: added /EVÍC - 24_7.ogg
+2025-03-31T19:00:00 update: added /NF - Lie.ogg
+2025-03-31T19:00:00 update: added /OneRepublic - Connection.ogg
+2025-03-31T19:00:00 update: added /Marshmello - Happier.ogg
+2025-03-31T19:00:00 update: added /AJR - Pretender - Acoustic.ogg
+2025-03-31T19:00:00 update: added /Daddy Yankee - Dura.ogg
+2025-03-31T19:00:00 update: added /Jesse & Joy - Chocolate.ogg
+2025-03-31T19:00:00 update: added /OneRepublic - Kids.ogg
+2025-03-31T19:00:00 update: added /Scott Helman - Sweet Tooth.ogg
+2025-03-31T19:00:00 update: added /Jon Bellion - Stupid Deep.ogg
+2025-03-31T19:00:00 update: added /Ale Aguirre - Guerra Perdida.ogg
+2025-03-31T19:00:00 update: added /Asking Alexandria - When Everyday's The Weekend.ogg
+2025-03-31T19:00:00 update: added /Maroon 5 - Girls Like You.ogg
+2025-03-31T19:00:00 update: added /Jack & Jack - Beg.ogg
+2025-03-31T19:00:00 update: added /John Newman - Love Me Again.ogg
+2025-03-31T19:00:00 update: added /Florida Georgia Line - Simple.ogg
+2025-03-31T19:00:00 update: added /Pinkzebra - Larger Than Life (feat. Benji Jackson).ogg
+2025-03-31T19:00:00 update: added /Marshmello - Silence.ogg
+2025-03-31T19:00:00 update: added /Paramore - Hard Times.ogg
+2025-03-31T19:00:00 update: added /GAYLE - abcdefu.ogg
+2025-03-31T19:00:00 update: added /Queen - Save Me.ogg
+2025-03-31T19:00:00 update: added /Lil Wayne - Scared of the Dark (feat. XXXTENTACION).ogg
+2025-03-31T19:00:00 update: added /The Vamps - All Night.ogg
+2025-03-31T19:00:00 update: added /Maluma - Aloha.ogg
+2025-03-31T19:00:00 update: added /Why Don't We - 8 Letters.ogg
+2025-03-31T19:00:00 update: added /The Ghost Club - This Bird Has Flown.ogg
+2025-03-31T19:00:00 update: added /Post Malone - Candy Paint.ogg
+2025-03-31T19:00:00 update: added /Logic - 1-800-273-8255.ogg
+2025-03-31T19:00:00 update: added /AJR - Come Hang Out.ogg
+2025-03-31T19:00:00 update: added /OneRepublic - Life In Color.ogg
+2025-03-31T19:00:00 update: added /Elektronomia - Energy.ogg
+2025-03-31T19:00:00 update: added /Plain White T's - Hey There Delilah.ogg
+2025-03-31T19:00:00 update: added /Allstar Weekend - Mr Wonderful.ogg
+2025-03-31T19:00:00 update: added /Jonas Brothers - Sucker.ogg
+2025-03-31T19:00:00 update: added /Grizfolk - Waking Up The Giants.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - Demons.ogg
+2025-03-31T19:00:00 update: added /Charlie Puth - The Way I Am.ogg
+2025-03-31T19:00:00 update: added /Whosah - Make a Move.ogg
+2025-03-31T19:00:00 update: added /Daddy Yankee - Limbo.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - Hear Me.ogg
+2025-03-31T19:00:00 update: added /I DONT KNOW HOW BUT THEY FOUND ME - Choke.ogg
+2025-03-31T19:00:00 update: added /AJR - Location - Recorded at Spotify Studios NYC.ogg
+2025-03-31T19:00:00 update: added /The Score - Revolution.ogg
+2025-03-31T19:00:00 update: added /AWOLNATION - Sail.ogg
+2025-03-31T19:00:00 update: added /Alvaro Soler - Magia.ogg
+2025-03-31T19:00:00 update: added /Bad Bunny - 25_8.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - It's Time.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - Smoke And Mirrors.ogg
+2025-03-31T19:00:00 update: added /Macklemore - CHANT (feat. Tones And I).ogg
+2025-03-31T19:00:00 update: added /Martin Garrix - Forbidden Voices.ogg
+2025-03-31T19:00:00 update: added /Queen - Crazy Little Thing Called Love.ogg
+2025-03-31T19:00:00 update: added /Noah Kahan - False Confidence.ogg
+2025-03-31T19:00:00 update: added /The Lumineers - Ho Hey.ogg
+2025-03-31T19:00:00 update: added /JVKE - golden hour.ogg
+2025-03-31T19:00:00 update: added /AJR - Burn the House Down.ogg
+2025-03-31T19:00:00 update: added /Javier Ramirez - Un Color a la Vez.ogg
+2025-03-31T19:00:00 update: added /Ina Wroldsen - Strongest (Alan Walker Remix).ogg
+2025-03-31T19:00:00 update: added /WALK THE MOON - Shut Up and Dance.ogg
+2025-03-31T19:00:00 update: added /Queen - Now I'm Here.ogg
+2025-03-31T19:00:00 update: added /Macklemore - Over It (feat. Donna Missal).ogg
+2025-03-31T19:00:00 update: added /Clean Bandit - Rather Be (feat. Jess Glynne).ogg
+2025-03-31T19:00:00 update: added /Luis Fonsi - Date La Vuelta.ogg
+2025-03-31T19:00:00 update: added /Ed Sheeran - Galway Girl.ogg
+2025-03-31T19:00:00 update: added /American Authors - I Wanna Go Out.ogg
+2025-03-31T19:00:00 update: added /Frank Walker - Leave the Light On.ogg
+2025-03-31T19:00:00 update: added /D Kaste - La Vuelta al Mundo.ogg
+2025-03-31T19:00:00 update: added /Erlandsson - All My Life - Radio Edit.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - Second Chances.ogg
+2025-03-31T19:00:00 update: added /Chord Overstreet - Hold On.ogg
+2025-03-31T19:00:00 update: added /Avicii - Lonely Together - (feat. Rita Ora) Alan Walker Remix.ogg
+2025-03-31T19:00:00 update: added /Steve Aoki - Waste It On Me (feat. BTS).ogg
+2025-03-31T19:00:00 update: added /Nano - Hold On.ogg
+2025-03-31T19:00:00 update: added /The Mowgli's - San Francisco.ogg
+2025-03-31T19:00:00 update: added /Bastille - Blame.ogg
+2025-03-31T19:00:00 update: added /Sia - The Greatest (feat. Kendrick Lamar).ogg
+2025-03-31T19:00:00 update: added /half•alive - still feel..ogg
+2025-03-31T19:00:00 update: added /Cocora - Donde Tú Quieras.ogg
+2025-03-31T19:00:00 update: added /Jaula de Grillos - Bengalas.ogg
+2025-03-31T19:00:00 update: added /Selena Gomez - Baila Conmigo (with Rauw Alejandro).ogg
+2025-03-31T19:00:00 update: added /Smallpools - Million Bucks - Violet Days Remix.ogg
+2025-03-31T19:00:00 update: added /KAROL G - EL MAKINON.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - Shots.ogg
+2025-03-31T19:00:00 update: added /Jon Bellion - Blu.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - Thunder.ogg
+2025-03-31T19:00:00 update: added /Carla Morrison - Contigo.ogg
+2025-03-31T19:00:00 update: added /The Chainsmokers - Hope.ogg
+2025-03-31T19:00:00 update: added /Alec Benjamin - If We Have Each Other.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - Gold.ogg
+2025-03-31T19:00:00 update: added /Juan Ingaramo - Casamiento.ogg
+2025-03-31T19:00:00 update: added /Bastille - Things We Lost In The Fire.ogg
+2025-03-31T19:00:00 update: added /KREAM - Know This Love (feat. Litens).ogg
+2025-03-31T19:00:00 update: added /Twenty One Pilots - Stressed Out.ogg
+2025-03-31T19:00:00 update: added /Simple Plan - I Don't Wanna Be Sad.ogg
+2025-03-31T19:00:00 update: added /Luis R Conriquez - Me Metí En El Ruedo.ogg
+2025-03-31T19:00:00 update: added /Tierra Adentro - Soy Latino.ogg
+2025-03-31T19:00:00 update: added /Sterkøl - You & I (feat. Tyler Sjöström & Bertrand Lacoste) - VINIL Remix.ogg
+2025-03-31T19:00:00 update: added /Nestior - Pompitas Rosas.ogg
+2025-03-31T19:00:00 update: added /Dan Croll - Bad Boy.ogg
+2025-03-31T19:00:00 update: added /Bastille - Nocturnal Creatures.ogg
+2025-03-31T19:00:00 update: added /Bad Bunny - YO VISTO ASÍ.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - Walking The Wire.ogg
+2025-03-31T19:00:00 update: added /Lytos - Que No.ogg
+2025-03-31T19:00:00 update: added /Dvicio - Discúlpame.ogg
+2025-03-31T19:00:00 update: added /Lukas Graham - Happy For You (feat. Ximena Sariñana).ogg
+2025-03-31T19:00:00 update: added /A Great Big World - Kaleidoscope.ogg
+2025-03-31T19:00:00 update: added /Ansel Elgort - Thief.ogg
+2025-03-31T19:00:00 update: added /Bastille - Laughter Lines - Bonus Track.ogg
+2025-03-31T19:00:00 update: added /Juan Rached - Tq para mi ✨.ogg
+2025-03-31T19:00:00 update: added /Ziv Zaifman - A Million Dreams.ogg
+2025-03-31T19:00:00 update: added /pewdiepie - Congratulations.ogg
+2025-03-31T19:00:00 update: added /Alex Ponce - Cerrando Ciclos.ogg
+2025-03-31T19:00:00 update: added /Flavio - Mi otra mitad.ogg
+2025-03-31T19:00:00 update: added /Mikecrack - Tú eras quien.ogg
+2025-03-31T19:00:00 update: added /Twenty One Pilots - Trees.ogg
+2025-03-31T19:00:00 update: added /AMZY - Sorry (Not Sorry).ogg
+2025-03-31T19:00:00 update: added /Sam Smith - Stay With Me.ogg
+2025-03-31T19:00:00 update: added /J Balvin - Otra Noche Sin Ti.ogg
+2025-03-31T19:00:00 update: added /The White Stripes - We're Going To Be Friends.ogg
+2025-03-31T19:00:00 update: added /Mumford & Sons - Little Lion Man.ogg
+2025-03-31T19:00:00 update: added /Portugal. The Man - Feel It Still.ogg
+2025-03-31T19:00:00 update: added /Khalid - Angels.ogg
+2025-03-31T19:00:00 update: added /The Revivalists - Wish I Knew You.ogg
+2025-03-31T19:00:00 update: added /George Ezra - Pretty Shining People - Jack Wins Remix.ogg
+2025-03-31T19:00:00 update: added /Black Eyed Peas - RITMO (Bad Boys For Life).ogg
+2025-03-31T19:00:00 update: added /Jon Bellion - All Time Low.ogg
+2025-03-31T19:00:00 update: added /NF - Let You Down.ogg
+2025-03-31T19:00:00 update: added /Sofía Reyes - Casualidad.ogg
+2025-03-31T19:00:00 update: added /Bad Bunny - Si Veo a Tu Mamá.ogg
+2025-03-31T19:00:00 update: added /Phillip Phillips - Home.ogg
+2025-03-31T19:00:00 update: added /The Afters - Moments Like This.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - Natural.ogg
+2025-03-31T19:00:00 update: added /Queen - Body Language.ogg
+2025-03-31T19:00:00 update: added /Imagine Dragons - Radioactive.ogg
+2025-03-31T19:00:00 update: added /Alexander Stewart - i wish you cheated.ogg
+2025-03-31T19:00:00 update: added /Bastille - Bad Blood.ogg
+2025-03-31T19:00:00 update: added /The Change - Hora Loca.ogg
+2025-03-31T19:00:00 update: added /Fall Out Boy - Alone Together.ogg
+2025-03-31T19:00:00 update: added /Florence + The Machine - Cosmic Love.ogg
+2025-03-31T19:00:00 update: added /Steve Aoki - Just Hold On.ogg
+2025-03-31T19:00:00 update: added /Khalid - The Ways (with Swae Lee).ogg
+2025-03-31T19:00:00 update: added /Khalid - Better.ogg
+2025-03-31T19:00:00 update: added /Michael Bublé - Haven't Met You Yet.ogg
+2025-03-31T19:00:00 update: added /CNCO - Dejaría Todo.ogg
+2025-03-31T19:00:00 update: added /Kodaline - Brother.ogg
+2025-03-31T19:00:00 update: added /Natalia Lafourcade - Hasta la Raíz.ogg
+2025-03-31T19:00:00 update: added /KAROL G - Ocean.ogg
+2025-03-31T19:00:00 update: added /Luis Ángel Gómez Jaramillo - El Latido de mi Corazón.ogg
+2025-03-31T19:00:00 update: added /Alan Walker - Do It All for You.ogg
+2025-03-31T19:00:00 update: added /Macklemore - Glorious (feat. Skylar Grey).ogg
+2025-03-31T19:00:00 update: added /Samantha - UN POQUITO.ogg
+2025-03-31T19:00:00 update: added /Dean Lewis - Be Alright.ogg
+2025-03-31T19:00:00 update: added /Lucas Requena - El Cuarteto De Ibai - Versión Oficial.ogg
+2025-03-31T19:00:00 update: added /Pedro Capó - Calma - Remix.ogg
+2025-03-31T19:00:00 update: added /CNCO - Hey DJ.ogg
+2025-03-31T19:00:00 update: added /Bastille - Daniel In The Den.ogg
+2025-03-31T19:00:00 update: added /Beau Young Prince - Let Go.ogg
+2025-03-31T19:00:00 update: added /AJR - Break My Face.ogg
+2025-03-31T19:00:00 update: added /Yoandri - Cherry on Top.ogg
+2025-03-31T19:00:00 update: added /Russ - Me You.ogg
+2025-03-31T19:00:00 update: added /5 Seconds of Summer - Youngblood.ogg

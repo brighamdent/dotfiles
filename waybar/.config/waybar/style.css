@@ -2,7 +2,8 @@
 /* @import '/home/brigham/.cache/wal/halftransparent.css'; */
 * {
   border: none;
-  font-family: Roboto, Arial, sans-serif;
+  font-family: FontAwesome, Arial, sans-serif, "Font Awesome 7 Free Solid";
+  /* font-family: Jetbrains NF Mono; */
   font-size: 17px;
   letter-spacing: 1px;
   /* font-weight: bold; */

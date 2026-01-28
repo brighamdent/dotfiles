@@ -33,7 +33,7 @@ alias homelab "ssh brigham@192.168.58"
 cat /home/brigham/.cache/wal/sequences
 
 #Variables
-set GTK_THEME -g Adwaita:dark
+set GTK_THEME Adwaita:dark
 set QT_STYLE_OVERRIDE -g Adwaita-dark
 
 #Functions for Fzf "Find file in current directory"
