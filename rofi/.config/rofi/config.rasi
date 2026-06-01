@@ -68,7 +68,7 @@ inputbar {
     border-radius:               25px;
     orientation:                 horizontal;
     children:                    ["entry", "dummy", "mode-switcher" ];
-    background-image:            url("/home/brigham/media/wallpapers/samsung-galaxy-book-5120x2880-14303.jpg", width);
+    background-image:            url("/home/brigham/media/wallpapers/windows-11-landscape-scenery-sunset-stock-night-6400x4000-5670.jpg", width);
 }
 
 /* ---- Entry input ---- */

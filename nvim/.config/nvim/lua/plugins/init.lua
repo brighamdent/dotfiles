@@ -91,48 +91,6 @@ return {
       --Config goes here
     },
   },
-  -- {
-  --   "folke/trouble.nvim",
-  --   dependencies = { "nvim-tree/nvim-web-devicons" },
-  --   opts = {
-  --     -- your configuration comes here
-  --     -- or leave it empty ;to use the default settings
-  --     -- refer to the configuration section below
-  --   },
-  --   keys = {
-  --     {
-  --       "<leader>lf",
-  --       "<cmd>Trouble diagnostics toggle<cr>",
-  --       desc = "Diagnostics (Trouble)",
-  --     },
-  --     {
-  --       "<leader>xX",
-  --       "<cmd>Trouble diagnostics toggle filter.buf=0<cr>",
-  --       desc = "Buffer Diagnostics (Trouble)",
-  --     },
-  --     {
-  --       "<leader>cs",
-  --       "<cmd>Trouble symbols toggle focus=false<cr>",
-  --       desc = "Symbols (Trouble)",
-  --     },
-  --     {
-  --       "<leader>cl",
-  --       "<cmd>Trouble lsp toggle focus=false win.position=right<cr>",
-  --       desc = "LSP Definitions / references / ... (Trouble)",
-  --     },
-  --     {
-  --       "<leader>xL",
-  --       "<cmd>Trouble loclist toggle<cr>",
-  --       desc = "Location List (Trouble)",
-  --     },
-  --     {
-  --       "<leader>xQ",
-  --       "<cmd>Trouble qflist toggle<cr>",
-  --       desc = "Quickfix List (Trouble)",
-  --     },
-  --   },
-  --   lazy = false,
-  -- },
   {
     "hrsh7th/nvim-cmp",
     opts = function()
@@ -167,15 +125,6 @@ return {
   {
     "windwp/nvim-ts-autotag",
     lazy = false,
-    opts = {
-      -- Defaults
-      enable_close = true, -- Auto close tags
-      enable_rename = true, -- Auto rename pairs of tags
-      enable_close_on_slash = false, -- Auto close on trailing </
-    },
-    -- Also override individual filetype configs, these take priority.
-    -- Empty by default, useful if one of the "opts" global settings
-    -- doesn't work well in a specific filetype
   },
   {
     "karb94/neoscroll.nvim",
@@ -307,31 +256,6 @@ return {
       "DB",
     },
   },
-  -- {
-  --   "kristijanhusak/vim-dadbod-ui",
-  --   dependencies = {
-  --     { "tpope/vim-dadbod",                     lazy = true },
-  --     { "kristijanhusak/vim-dadbod-completion", ft = { "sql", "mysql", "plsql" }, lazy = true },
-  --   },
-  --   cmd = {
-  --     "DBUI",
-  --     "DBUIToggle",
-  --     "DBUIAddConnection",
-  --     "DBUIFindBuffer",
-  --   },
-  --   init = function()
-  --     -- Your DBUI configuration
-  --     vim.g.db_ui_use_nerd_fonts = 1
-  --   end,
-  -- },
-  -- {
-  --   "kristijanhusak/vim-dadbod-completion",
-  --   init = function()
-  --     -- Your DBUI configuration
-  --     vim.g.db_ui_use_nvim_notify = 1
-  --     vim.g.db_ui_use_nerd_fonts = 1
-  --   end,
-  -- },
   {
     "NeogitOrg/neogit",
     cmd = { "Neogit" },
