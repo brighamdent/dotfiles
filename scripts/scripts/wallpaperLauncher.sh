@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 #  ██╗    ██╗ █████╗ ██╗     ██╗     ██████╗  █████╗ ██████╗ ███████╗██████╗
 #  ██║    ██║██╔══██╗██║     ██║     ██╔══██╗██╔══██╗██╔══██╗██╔════╝██╔══██╗
 #  ██║ █╗ ██║███████║██║     ██║     ██████╔╝███████║██████╔╝█████╗  ██████╔╝
@@ -45,7 +45,7 @@ for imagen in "$wall_dir"/*.{jpg,jpeg,png,webp}; do
 	if [ -f "$imagen" ]; then
 		nombre_archivo=$(basename "$imagen")
 			if [ ! -f "${cacheDir}/${nombre_archivo}" ] ; then
-				convert -strip "$imagen" -thumbnail 800x450^ -gravity center -extent 800x450 "${cacheDir}/${nombre_archivo}"
+				magick convert -strip "$imagen" -thumbnail 800x450^ -gravity center -extent 800x450 "${cacheDir}/${nombre_archivo}"
 			fi
     fi
 done

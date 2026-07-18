@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 
 # Defining the path to the Rofi theme file
 rofi_theme_file="$HOME/.config/rofi/config.rasi"
@@ -16,12 +16,31 @@ wal -i $1 -n
 
 # cat /home/brigham/.cache/wal/sequences
 #Refreshes swaync
-swaync-client -rs
+# swaync-client -rs
 mkdir -p "$HOME/.current_wallpaper"
 
 #Saves the current wallpaper in ~/.current_wallpaper/currentwallpaper.png
-convert $1 /$HOME/.current_wallpaper/currentwallpaper.png
+# magick convert $1 /$HOME/.current_wallpaper/currentwallpaper.png
 
 #Blurs the current wallpaper for wlogout to use
-convert $HOME/.current_wallpaper/currentwallpaper.png -scale 10% -blur 0x4 -resize 1000% $HOME/.current_wallpaper/currentwallpaperblurred.png
+# magick convert $HOME/.current_wallpaper/currentwallpaper.png -scale 10% -blur 0x4 -resize 1000% $HOME/.current_wallpaper/currentwallpaperblurred.png
 
+echo "$(date) - Converting wallpaper: $1"
+
+which magick >> /tmp/wallpaper.log
+# echo "HOME=$HOME" >> /tmp/wallpaper.log
+
+magick convert "$1" "$HOME/.current_wallpaper/currentwallpaper.png" \
+  >> /tmp/wallpaper.log 2>&1
+
+echo "$(date) - Generating blurred wallpaper"
+
+
+magick convert \
+    "$HOME/.current_wallpaper/currentwallpaper.png" \
+    -scale 10% \
+    -blur 0x4 \
+    -resize 1000% \
+    "$HOME/.current_wallpaper/currentwallpaperblurred.png" \
+    && echo "$(date) - Blur generation successful" \
+    || echo "$(date) - Blur generation failed"
